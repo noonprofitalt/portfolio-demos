@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"static/chunks/224-a810a4e59ff3ca09.js"
+3:"static/chunks/396-3e5e1d31c2dd4884.js"
+4:"static/chunks/922-4b769e5a92b8dbe4.js"
+5:"static/chunks/app/layout-a895195b3695f486.js"
+6:I[50834,["224","$2","396","$3","922","$4","177","$5"],"Providers"]
+7:I[28447,[],""]
+8:I[13731,[],""]
+d:"static/chunks/960-ac8a6fa4686516cb.js"
+e:"static/chunks/753-ceef84f03a468201.js"
+f:"static/chunks/app/t/%5Btoken%5D/page-b9e8e31f4047476d.js"
+10:I[58928,["224","$2","960","$d","753","$e","699","$f"],"default"]
+12:I[246,[],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[246,[],"$15"]
+18:"MetadataBoundary"
+19:I[246,[],"$18"]
+1b:I[92005,[],"default",1]
+:HL["/_next/static/css/f8d81ec5a9b6569e.css","style"]
+:HL["/_next/static/css/e70399a0fd2ba031.css","style"]
+a:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"params":"$@11"}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":{"n":"token","t":"d","k":"demo-completed-1","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qc"}]]
+9:[["children",{"s":"t","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","t","demo-completed-1"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f8d81ec5a9b6569e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/e70399a0fd2ba031.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_b017b5 h-full antialiased","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/png","sizes":"32x32","href":"/icon.png"}],["$","link",null,{"rel":"apple-touch-icon","href":"/icon.png"}]]}],["$","body",null,{"className":"min-h-full flex flex-col bg-[#f7f7f7] font-sans text-[#4b4b4b] selection:bg-[#d7ffb8] selection:text-[#58a700]","children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"tNdNRXgqZoCIEFSO97xmH"}
+a:C
+11:{"token":"demo-completed-1"}
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+1c:I[39955,[],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"Suhara Admin · L.L. 2185 Portal"}],["$","meta","1",{"name":"description","content":"Official Suhara Foreign Employment Agency Staff & Admin Management Portal (Govt. License L.L. 2185), Kurunegala, Sri Lanka."}],["$","link","2",{"rel":"shortcut icon","href":"/icon.png"}],["$","link","3",{"rel":"icon","href":"/icon.png","sizes":"32x32","type":"image/png"}],["$","link","4",{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link","5",{"rel":"apple-touch-icon","href":"/icon.png"}],["$","$L1c","6",{}]]
