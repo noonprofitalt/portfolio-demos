@@ -1,0 +1,1 @@
+import{j as e}from"./index-BrFqPJxo.js";const m=({className:r="",count:s=1})=>s>1?e.jsx(e.Fragment,{children:Array.from({length:s}).map((t,a)=>e.jsx("div",{className:`animate-pulse bg-slate-200 rounded ${r}`},a))}):e.jsx("div",{className:`animate-pulse bg-slate-200 rounded ${r}`});export{m as S};

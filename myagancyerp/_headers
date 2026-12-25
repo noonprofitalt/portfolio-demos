@@ -1,0 +1,25 @@
+# ============================================================
+# MYAgancyDev ERP — Cloudflare Pages Headers Config
+# ============================================================
+# For Cloudflare Pages, headers are configured here (not netlify.toml)
+# This file is auto-processed by Cloudflare Pages on deployment.
+
+# Security headers for all routes
+/*
+  X-Frame-Options: DENY
+  X-XSS-Protection: 1; mode=block
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'self'; script-src 'self' https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob:; connect-src 'self' https://firestore.googleapis.com https://firebase.googleapis.com https://identitytoolkit.googleapis.com wss:; object-src 'none'; base-uri 'self'; frame-ancestors 'none';
+
+# Long-lived cache for Vite hashed assets (immutable)
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# No cache for HTML and manifests (always fresh)
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
